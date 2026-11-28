@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* ── GIS-style design tokens ─────────────────────────────────────── */
+:root {
+  --color-map-bg: #0f172a;        /* slate-900 */
+  --color-panel-bg: #f8fafc;      /* slate-50 */
+  --color-primary: #059669;       /* emerald-600 */
+  --color-primary-hover: #047857; /* emerald-700 */
+  --color-border: #e2e8f0;        /* slate-200 */
+  --color-text: #1e293b;          /* slate-800 */
+  --color-text-muted: #64748b;    /* slate-500 */
+  --color-error: #dc2626;         /* red-600 */
+  --color-success: #16a34a;       /* green-600 */
+}
+
+/* ── Base reset ───────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-map-bg);
+  color: var(--color-text);
+}
